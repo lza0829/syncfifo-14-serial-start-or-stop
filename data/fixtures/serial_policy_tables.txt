@@ -1,0 +1,4 @@
+串行提交两档台账（同一比特流）
+起始提交 serial_start_commit : words=A5 5A C3 3C F0 0F 96 69 beats=[8, 16, 24, 32, 40, 48, 56, 64]
+结束提交 serial_stop_commit  : words=52 AD 61 1E F8 07 CB 34 beats=[10, 18, 26, 34, 42, 50, 58, 66]
+matched-differ=True disjoint=True skew=[2, 2, 2, 2, 2, 2, 2, 2]

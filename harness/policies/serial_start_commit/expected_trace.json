@@ -1,0 +1,146 @@
+{
+  "policy": "serial_start_commit",
+  "zh": "起始提交",
+  "authority": 0,
+  "src_label": "START",
+  "rule": "起始事件成立即锚定其后的 8 个比特窗；第 8 个后置比特采样时拼字入队，结束事件不得改这笔账。",
+  "fixture_hex": "data/fixtures/serial_slots.hex",
+  "fixture_txt": "data/fixtures/serial_bitstream.txt",
+  "slots_per_pour": 68,
+  "pours": 2,
+  "beat_phase_mod8": 0,
+  "boundary_words_first_pour": [
+    165,
+    90,
+    195,
+    60,
+    240,
+    15,
+    150,
+    105
+  ],
+  "beat_local_slots_first_pour": [
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64
+  ],
+  "records": [
+    {
+      "pour": 0,
+      "local_slot": 8,
+      "global_slot": 8,
+      "word": 165,
+      "src": "START"
+    },
+    {
+      "pour": 0,
+      "local_slot": 16,
+      "global_slot": 16,
+      "word": 90,
+      "src": "START"
+    },
+    {
+      "pour": 0,
+      "local_slot": 24,
+      "global_slot": 24,
+      "word": 195,
+      "src": "START"
+    },
+    {
+      "pour": 0,
+      "local_slot": 32,
+      "global_slot": 32,
+      "word": 60,
+      "src": "START"
+    },
+    {
+      "pour": 0,
+      "local_slot": 40,
+      "global_slot": 40,
+      "word": 240,
+      "src": "START"
+    },
+    {
+      "pour": 0,
+      "local_slot": 48,
+      "global_slot": 48,
+      "word": 15,
+      "src": "START"
+    },
+    {
+      "pour": 0,
+      "local_slot": 56,
+      "global_slot": 56,
+      "word": 150,
+      "src": "START"
+    },
+    {
+      "pour": 0,
+      "local_slot": 64,
+      "global_slot": 64,
+      "word": 105,
+      "src": "START"
+    },
+    {
+      "pour": 1,
+      "local_slot": 8,
+      "global_slot": 76,
+      "word": 165,
+      "src": "START"
+    },
+    {
+      "pour": 1,
+      "local_slot": 16,
+      "global_slot": 84,
+      "word": 90,
+      "src": "START"
+    },
+    {
+      "pour": 1,
+      "local_slot": 24,
+      "global_slot": 92,
+      "word": 195,
+      "src": "START"
+    },
+    {
+      "pour": 1,
+      "local_slot": 32,
+      "global_slot": 100,
+      "word": 60,
+      "src": "START"
+    },
+    {
+      "pour": 1,
+      "local_slot": 40,
+      "global_slot": 108,
+      "word": 240,
+      "src": "START"
+    },
+    {
+      "pour": 1,
+      "local_slot": 48,
+      "global_slot": 116,
+      "word": 15,
+      "src": "START"
+    },
+    {
+      "pour": 1,
+      "local_slot": 56,
+      "global_slot": 124,
+      "word": 150,
+      "src": "START"
+    },
+    {
+      "pour": 1,
+      "local_slot": 64,
+      "global_slot": 132,
+      "word": 105,
+      "src": "START"
+    }
+  ]
+}

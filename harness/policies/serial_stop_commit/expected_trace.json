@@ -1,0 +1,146 @@
+{
+  "policy": "serial_stop_commit",
+  "zh": "结束提交",
+  "authority": 1,
+  "src_label": "STOP",
+  "rule": "比特滚动进入 8 深窗；只有结束事件成立时，才把该结束槽之前的 8 个槽拼成字节入队；起始事件不得提前入账。",
+  "fixture_hex": "data/fixtures/serial_slots.hex",
+  "fixture_txt": "data/fixtures/serial_bitstream.txt",
+  "slots_per_pour": 68,
+  "pours": 2,
+  "beat_phase_mod8": 2,
+  "boundary_words_first_pour": [
+    82,
+    173,
+    97,
+    30,
+    248,
+    7,
+    203,
+    52
+  ],
+  "beat_local_slots_first_pour": [
+    10,
+    18,
+    26,
+    34,
+    42,
+    50,
+    58,
+    66
+  ],
+  "records": [
+    {
+      "pour": 0,
+      "local_slot": 10,
+      "global_slot": 10,
+      "word": 82,
+      "src": "STOP"
+    },
+    {
+      "pour": 0,
+      "local_slot": 18,
+      "global_slot": 18,
+      "word": 173,
+      "src": "STOP"
+    },
+    {
+      "pour": 0,
+      "local_slot": 26,
+      "global_slot": 26,
+      "word": 97,
+      "src": "STOP"
+    },
+    {
+      "pour": 0,
+      "local_slot": 34,
+      "global_slot": 34,
+      "word": 30,
+      "src": "STOP"
+    },
+    {
+      "pour": 0,
+      "local_slot": 42,
+      "global_slot": 42,
+      "word": 248,
+      "src": "STOP"
+    },
+    {
+      "pour": 0,
+      "local_slot": 50,
+      "global_slot": 50,
+      "word": 7,
+      "src": "STOP"
+    },
+    {
+      "pour": 0,
+      "local_slot": 58,
+      "global_slot": 58,
+      "word": 203,
+      "src": "STOP"
+    },
+    {
+      "pour": 0,
+      "local_slot": 66,
+      "global_slot": 66,
+      "word": 52,
+      "src": "STOP"
+    },
+    {
+      "pour": 1,
+      "local_slot": 10,
+      "global_slot": 78,
+      "word": 82,
+      "src": "STOP"
+    },
+    {
+      "pour": 1,
+      "local_slot": 18,
+      "global_slot": 86,
+      "word": 173,
+      "src": "STOP"
+    },
+    {
+      "pour": 1,
+      "local_slot": 26,
+      "global_slot": 94,
+      "word": 97,
+      "src": "STOP"
+    },
+    {
+      "pour": 1,
+      "local_slot": 34,
+      "global_slot": 102,
+      "word": 30,
+      "src": "STOP"
+    },
+    {
+      "pour": 1,
+      "local_slot": 42,
+      "global_slot": 110,
+      "word": 248,
+      "src": "STOP"
+    },
+    {
+      "pour": 1,
+      "local_slot": 50,
+      "global_slot": 118,
+      "word": 7,
+      "src": "STOP"
+    },
+    {
+      "pour": 1,
+      "local_slot": 58,
+      "global_slot": 126,
+      "word": 203,
+      "src": "STOP"
+    },
+    {
+      "pour": 1,
+      "local_slot": 66,
+      "global_slot": 134,
+      "word": 52,
+      "src": "STOP"
+    }
+  ]
+}

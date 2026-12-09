@@ -17,4 +17,9 @@ iverilog -g2012 -I rtl -o "$OUT/tb_level_marks.vvp" \
 vvp "$OUT/tb_level_marks.vvp" | tee "$OUT/marks.log"
 grep -q "MARKS_PASS" "$OUT/marks.log"
 
+# Serial commit-policy differential gate: same bitstream under the
+# start-commit vs stop-commit authority, 对拍 + waveform marks + serial synth.
+sh "$ROOT/scripts/run_serial.sh" 2>&1 | tee -a "$OUT/sim.log"
+grep -q "SERIAL_SUITE_PASS" "$OUT/sim.log"
+
 echo "SIM_SUITE_PASS" | tee -a "$OUT/sim.log"

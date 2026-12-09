@@ -15,6 +15,7 @@ const NAV = [
   ["/", "器件一览"],
   ["/wave", "波形节选"],
   ["/scoreboard", "读写对拍"],
+  ["/serial", "串行提交"],
   ["/flags", "满空灯位"],
   ["/levels", "水位刻度"],
   ["/synth", "综合体检"],
@@ -122,6 +123,40 @@ function ScorePage() {
   return <Board title="读写对拍" data={data} err={err} busy={busy} onRefresh={load} />;
 }
 
+function SerialPage() {
+  const { data, err, busy, load } = useUi("/api/serial");
+  const [running, setRunning] = useState(false);
+  const [runErr, setRunErr] = useState("");
+
+  const runGate = useCallback(async () => {
+    setRunning(true);
+    setRunErr("");
+    try {
+      await api("/api/serial", { method: "POST", body: "{}" });
+      await load();
+    } catch (e) {
+      setRunErr(String(e.message || e));
+    } finally {
+      setRunning(false);
+    }
+  }, [load]);
+
+  return (
+    <Board
+      title="串行提交对拍"
+      data={data}
+      err={err || runErr}
+      busy={busy || running}
+      onRefresh={load}
+      extra={
+        <button type="button" disabled={busy || running} onClick={runGate}>
+          {running ? "双档对拍运行中…" : "重跑串行对拍"}
+        </button>
+      }
+    />
+  );
+}
+
 function FlagsPage() {
   const { data, err, busy, load } = useUi("/api/flags");
   return <Board title="满空灯位" data={data} err={err} busy={busy} onRefresh={load} />;
@@ -207,6 +242,7 @@ export default function App() {
         <Route path="/" element={<CatalogPage />} />
         <Route path="/wave" element={<WavePage />} />
         <Route path="/scoreboard" element={<ScorePage />} />
+        <Route path="/serial" element={<SerialPage />} />
         <Route path="/flags" element={<FlagsPage />} />
         <Route path="/levels" element={<LevelsPage />} />
         <Route path="/synth" element={<SynthPage />} />

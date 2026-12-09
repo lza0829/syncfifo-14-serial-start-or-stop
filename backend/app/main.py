@@ -64,6 +64,16 @@ def api_scoreboard():
     return ui_only(suite.scoreboard_view())
 
 
+@app.get("/api/serial")
+def api_serial():
+    return ui_only(suite.serial_view())
+
+
+@app.post("/api/serial")
+def api_serial_run():
+    return ui_only(suite.run_serial_gate())
+
+
 @app.get("/api/flags")
 def api_flags():
     return ui_only(suite.flags_view())
